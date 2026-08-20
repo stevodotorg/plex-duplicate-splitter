@@ -5,7 +5,14 @@ A fast, lightweight, and **zero-dependency** Python tool that automatically find
 [![Python Version](https://img.shields.io/badge/python-3.6+-blue.svg)](https://www.python.org/downloads/)
 [![Dependencies](https://img.shields.io/badge/dependencies-none%20(pure%20standard%20library)-brightgreen.svg)]()
 [![Plex API](https://img.shields.io/badge/plex-REST%20API-e5a00d.svg)](https://plex.tv)
+[![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blueviolet.svg)](https://stevodotorg.github.io/plex-duplicate-splitter/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+---
+
+## 🌐 Live Web Guide & Documentation
+
+Visit the interactive web documentation: **[https://stevodotorg.github.io/plex-duplicate-splitter/](https://stevodotorg.github.io/plex-duplicate-splitter/)**
 
 ---
 
@@ -53,7 +60,7 @@ Your Plex Token (`X-Plex-Token`) grants access to your server's API. Here is how
 
 ### 1. Clone or Download
 ```bash
-git clone https://github.com/yourusername/plex-duplicate-splitter.git
+git clone https://github.com/stevodotorg/plex-duplicate-splitter.git
 cd plex-duplicate-splitter
 ```
 *(Or simply download `plex-duplicate-splitter.py` directly).*
