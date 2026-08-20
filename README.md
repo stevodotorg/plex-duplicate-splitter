@@ -1,4 +1,5 @@
 # 🎬 Plex Duplicate Splitter
+### *Automatic Batch Un-Merging for Movies & TV Shows in Plex Media Server*
 
 A fast, lightweight, and **zero-dependency** Python tool that automatically finds and batch-splits all merged duplicates (movies and TV shows) across your Plex Media Server libraries.
 
